@@ -1,0 +1,2 @@
+# Syntriq-internship
+Internship tasks 
